@@ -1,6 +1,6 @@
 name: Build Little Browser
 
-on:
+"on":
   push:
     tags: ['v*']
   workflow_dispatch:
