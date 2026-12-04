@@ -48,7 +48,7 @@ jobs:
             --collect-all PySide6 \
             --hidden-import PySide6.QtWebEngineCore \
             --hidden-import PySide6.QtWebEngineWidgets \
-            main.py
+            browser.py
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
